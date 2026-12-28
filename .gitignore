@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Downloaded MP3s (NEVER commit these - copyright + bloat)
+downloads/*
+!downloads/.gitkeep
+
+# User-specific files
+.saphra/
+.env
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

@@ -1,0 +1,11 @@
+# Web framework
+Flask>=3.0.0,<4.0.0
+
+# YouTube downloader & metadata extraction
+yt-dlp>=2024.8.6
+
+# Production WSGI server (for deployment later)
+gunicorn>=22.0.0; sys_platform != "win32"
+
+# Environment variable loader (optional, for future config)
+python-dotenv>=1.0.0
