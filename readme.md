@@ -9,7 +9,6 @@ FFmpeg is a system binary and cannot be installed via `pip`. You must install it
 
 - **Windows:** `winget install --id Gyan.FFmpeg -e`
 - **macOS:** `brew install ffmpeg`
-- **Ubuntu/Debian:** `sudo apt update && sudo apt install -y ffmpeg`
 
 Verify installation:
 
@@ -19,4 +18,4 @@ pip install -r requirements.txt
 
 ### Run the app 
 python app.py
-### paste this in browser: http://127.0.0.1:5000
+### paste this in browser: http://127.0.0.1:8888
